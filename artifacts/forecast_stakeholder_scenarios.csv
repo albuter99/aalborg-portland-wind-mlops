@@ -1,21 +1,21 @@
 turbine,number_of_turbines,forecast_generation_mwh,estimated_7d_demand_mwh,grid_required_mwh,coverage_percent,forecast_method
-Vestas V136 4.5 MW,1,273.83,4913.64,4639.8,5.57,Physical turbine power curve
-Vestas V136 4.5 MW,2,547.66,4913.64,4365.97,11.15,Physical turbine power curve
-Vestas V136 4.5 MW,3,821.49,4913.64,4092.14,16.72,Physical turbine power curve
-Vestas V136 4.5 MW,5,1369.16,4913.64,3544.48,27.86,Physical turbine power curve
-Vestas V136 4.5 MW,10,2738.31,4913.64,2175.32,55.73,Physical turbine power curve
-Siemens Gamesa SG 5.0-145,1,328.27,4913.64,4585.36,6.68,Physical turbine power curve
-Siemens Gamesa SG 5.0-145,2,656.55,4913.64,4257.09,13.36,Physical turbine power curve
-Siemens Gamesa SG 5.0-145,3,984.82,4913.64,3928.81,20.04,Physical turbine power curve
-Siemens Gamesa SG 5.0-145,5,1641.37,4913.64,3272.27,33.4,Physical turbine power curve
-Siemens Gamesa SG 5.0-145,10,3282.74,4913.64,1630.9,66.81,Physical turbine power curve
-Nordex N149 5.X,1,289.71,4913.64,4623.93,5.9,Physical turbine power curve
-Nordex N149 5.X,2,579.41,4913.64,4334.22,11.79,Physical turbine power curve
-Nordex N149 5.X,3,869.12,4913.64,4044.52,17.69,Physical turbine power curve
-Nordex N149 5.X,5,1448.53,4913.64,3465.1,29.48,Physical turbine power curve
-Nordex N149 5.X,10,2897.07,4913.64,2016.57,58.96,Physical turbine power curve
-Enercon E-138 EP3,1,222.46,4913.64,4691.17,4.53,Physical turbine power curve
-Enercon E-138 EP3,2,444.93,4913.64,4468.71,9.05,Physical turbine power curve
-Enercon E-138 EP3,3,667.39,4913.64,4246.24,13.58,Physical turbine power curve
-Enercon E-138 EP3,5,1112.32,4913.64,3801.31,22.64,Physical turbine power curve
-Enercon E-138 EP3,10,2224.65,4913.64,2688.99,45.27,Physical turbine power curve
+Vestas V136 4.5 MW,1,150.67,4913.64,4762.97,3.07,Physical turbine power curve
+Vestas V136 4.5 MW,2,301.34,4913.64,4612.3,6.13,Physical turbine power curve
+Vestas V136 4.5 MW,3,452.0,4913.64,4461.63,9.2,Physical turbine power curve
+Vestas V136 4.5 MW,5,753.34,4913.64,4160.3,15.33,Physical turbine power curve
+Vestas V136 4.5 MW,10,1506.68,4913.64,3406.96,30.66,Physical turbine power curve
+Siemens Gamesa SG 5.0-145,1,180.05,4913.64,4733.58,3.66,Physical turbine power curve
+Siemens Gamesa SG 5.0-145,2,360.1,4913.64,4553.53,7.33,Physical turbine power curve
+Siemens Gamesa SG 5.0-145,3,540.15,4913.64,4373.48,10.99,Physical turbine power curve
+Siemens Gamesa SG 5.0-145,5,900.26,4913.64,4013.38,18.32,Physical turbine power curve
+Siemens Gamesa SG 5.0-145,10,1800.52,4913.64,3113.12,36.64,Physical turbine power curve
+Nordex N149 5.X,1,163.12,4913.64,4750.52,3.32,Physical turbine power curve
+Nordex N149 5.X,2,326.23,4913.64,4587.4,6.64,Physical turbine power curve
+Nordex N149 5.X,3,489.35,4913.64,4424.29,9.96,Physical turbine power curve
+Nordex N149 5.X,5,815.58,4913.64,4098.05,16.6,Physical turbine power curve
+Nordex N149 5.X,10,1631.16,4913.64,3282.47,33.2,Physical turbine power curve
+Enercon E-138 EP3,1,128.55,4913.64,4785.08,2.62,Physical turbine power curve
+Enercon E-138 EP3,2,257.1,4913.64,4656.53,5.23,Physical turbine power curve
+Enercon E-138 EP3,3,385.66,4913.64,4527.98,7.85,Physical turbine power curve
+Enercon E-138 EP3,5,642.76,4913.64,4270.88,13.08,Physical turbine power curve
+Enercon E-138 EP3,10,1285.52,4913.64,3628.12,26.16,Physical turbine power curve
